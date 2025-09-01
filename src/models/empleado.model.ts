@@ -13,6 +13,7 @@ export default class EmpleadoModel implements EmpleadoInterface{
     usuario: string;
     password: string;
 
+    
     constructor(data: EmpleadoInterface) {
         this.id = data.id;
         this.nombre = data.nombre;
